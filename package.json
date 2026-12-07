@@ -273,10 +273,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.13.0",
-    "lighthouse": "^13.6.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "lighthouse": "^13.7.0",
     "playwright-lighthouse": "^4.0.0",
     "typescript": "^7.0.2",
     "xlsx": "file:vendor/xlsx-0.20.3.tgz"
